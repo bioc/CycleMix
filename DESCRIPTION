@@ -1,5 +1,5 @@
 Package: CycleMix
-Version: 0.99.51
+Version: 0.99.62
 Date: 2018-06-18
 Title: Cell-Cycle using Mixture Models
 Authors@R: person(given="Tallulah", family="Andrews",
